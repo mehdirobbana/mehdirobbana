@@ -4,17 +4,15 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mehdirobbana"><img src="https://www.gitskins.com/api/section/hero?username=mehdirobbana&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189894247%3Fu%3De2f2874a52d0868ef44967edf7830f3719f8c0c6%26v%3D4" alt="mehdirobbana hero visual" /></a>
 </p>
 
-**Mehdi Robbana** · Backend or systems engineer
+**Mehdi Robbana** · 
 
 ## Currently learning
 
 > Building useful things and learning in public.
 
-**Learning next**
 
-- Python
-- Makefile
-- Dockerfile
+
+
 
 👥 **0** followers · **0** following
 
